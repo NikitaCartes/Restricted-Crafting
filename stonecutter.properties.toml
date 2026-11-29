@@ -12,7 +12,7 @@ mod_version = "1.0.1"
 #   https://repo.papermc.io / maven central: net.luckperms:api
 luckperms_version = "5.4"
 # MixinExtras (bundled on NeoForge; already shipped by fabric-loader on Fabric).
-mixinextras_version = "0.5.4"
+mixinextras_version = "0.5.5"
 
 # ---------------------------------------------------------------------------
 # Fabric
@@ -51,9 +51,19 @@ minecraft_version = "26.1"
 java_version = "25"
 loader_version = "0.19.5"
 fabric_version = "0.144.3+26.1"
-display_name = "[26.1 - 26.3]"
+display_name = "[26.1, 26.2, 26.3]"
 supported_versions = "26.1,26.1.1,26.1.2,26.2,26.3"
-supported_minecraft_version = ">=26.1"
+supported_minecraft_version = ">=26.1- <26.4"
+
+[fabric."26.4"]
+minecraft_version = "26.4"
+java_version = "25"
+loader_version = "0.20.1"
+fabric_version = "0.169.2+26.4"
+luckperms_version = "5.5"
+display_name = "[26.4]"
+supported_versions = "26.4"
+supported_minecraft_version = ">=26.4-"
 
 # ---------------------------------------------------------------------------
 # NeoForge
@@ -88,6 +98,15 @@ supported_minecraft_version = "[1.21.11,26.1)"
 minecraft_version = "26.1"
 java_version = "25"
 neoforge_version = "26.1.2.75"
-display_name = "[NeoForge 26.1 - 26.3]"
+display_name = "[NeoForge 26.1, 26.2, 26.3]"
 supported_versions = "26.1,26.1.1,26.1.2,26.2,26.3"
-supported_minecraft_version = "[26.1,)"
+supported_minecraft_version = "[26.1,26.4)"
+
+[neoforge."26.4"]
+minecraft_version = "26.4"
+java_version = "25"
+neoforge_version = "26.4.0.0-beta"
+luckperms_version = "5.5"
+display_name = "[NeoForge 26.4]"
+supported_versions = "26.4"
+supported_minecraft_version = "[26.4,)"

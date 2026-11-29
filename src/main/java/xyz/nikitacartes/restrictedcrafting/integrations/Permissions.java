@@ -8,6 +8,12 @@ import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.server.permissions.Permission;
 import net.minecraft.server.permissions.PermissionLevel;
 //?}
+//? if >=26.4 {
+/*import net.minecraft.commands.CommandPermissionLevels;
+import net.minecraft.commands.Commands;
+import net.minecraft.server.permissions.PermissionCheck;
+import net.minecraft.server.permissions.PermissionProviderCheck;
+*///?}
 
 import xyz.nikitacartes.restrictedcrafting.RestrictedCrafting;
 
@@ -30,6 +36,22 @@ public final class Permissions {
     }
 
     /** Vanilla op-level gate. */
+    //? if >=26.4 {
+    /*public static PermissionProviderCheck<CommandSourceStack> requireLevel(int level) {
+        // restore a Predicate-based lucko check here if fabric-permissions-api ever exposes a PermissionCheck factory.
+        return Commands.hasPermission(permissionCheckFromInt(level));
+    }
+
+    static PermissionCheck permissionCheckFromInt(int level) {
+        return switch (level) {
+            case 1 -> CommandPermissionLevels.LEVEL_MODERATORS;
+            case 2 -> CommandPermissionLevels.LEVEL_GAMEMASTERS;
+            case 3 -> CommandPermissionLevels.LEVEL_ADMINS;
+            case 4 -> CommandPermissionLevels.LEVEL_OWNERS;
+            default -> throw new IllegalArgumentException("Invalid permission level: " + level);
+        };
+    }
+    *///?} else {
     public static Predicate<CommandSourceStack> requireLevel(int level) {
         //? if >=1.21.11 {
         return source -> source.permissions().hasPermission(new Permission.HasCommandLevel(PermissionLevel.byId(level)));
@@ -37,4 +59,5 @@ public final class Permissions {
         /*return source -> source.hasPermission(level);
         *///?}
     }
+    //?}
 }
