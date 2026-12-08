@@ -1,6 +1,7 @@
 ### Release notes
 #### Fix
-- Wording about permission values in LuckPerms
+- Catch permission check exception and apply `default` group for that player
+- 26.4 support on Fabric and NeoForge
 
 ---
 

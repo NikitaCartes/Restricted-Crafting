@@ -1,3 +1,9 @@
+### 1.0.2
+##### Minecraft 1.21.x, 26.1-26.4, Fabric and NeoForge
+
+1) Catch permission check exception and apply `default` group for that player
+2) 26.4 support on Fabric and NeoForge
+
 ### 1.0.1
 ##### Minecraft 1.21.x, 26.1-26.3, Fabric and NeoForge
 

@@ -51,7 +51,7 @@ tasks.named("compileJava") {
 }
 
 tasks.jar {
-    from("LICENSE")
+    from(rootProject.file("LICENSE"))
 }
 
 val modExpansions = mapOf(

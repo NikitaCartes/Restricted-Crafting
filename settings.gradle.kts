@@ -25,6 +25,6 @@ stonecutter {
         listOf("1.21", "1.21.2", "1.21.11", "26.1", "26.4").forEach { mc ->
             versions("$mc-neoforge" to mc).buildscript("build.neoforge.gradle.kts")
         }
-        vcsVersion = "1.21.11-fabric"
+        vcsVersion = "26.4-fabric"
     }
 }
